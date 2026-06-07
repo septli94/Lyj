@@ -1,0 +1,4 @@
+SECRET_KEY = 'abc123456secret'
+SQLALCHEMY_DATABASE_URI = 'sqlite:///grades.db'
+SQLALCHEMY_TRACK_MODIFICATIONS = False
+
